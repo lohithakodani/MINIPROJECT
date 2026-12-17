@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#090d16] text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+}
+
+/* Reusable Dark AI SaaS Design System */
+@layer components {
+  .rs-surface {
+    background-color: #0f1623;
+    border: 1px solid rgba(51, 65, 85, 0.65);
+    box-shadow: 0 8px 24px -8px rgba(2, 6, 23, 0.7);
+  }
+
+  .rs-surface-muted {
+    background-color: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(51, 65, 85, 0.55);
+  }
+
+  .rs-accent-gradient {
+    background: linear-gradient(135deg, #2563eb 0%, #06b6d4 55%, #7c3aed 100%);
+  }
+
+  .rs-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-white transition-all duration-150 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0f1623];
+    background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
+    box-shadow: 0 4px 14px -2px rgba(6, 182, 212, 0.35);
+  }
+
+  .rs-btn-primary:hover:not(:disabled) {
+    filter: brightness(1.08);
+    box-shadow: 0 6px 20px -2px rgba(6, 182, 212, 0.45);
+  }
+
+  .rs-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-200 bg-slate-800/90 border border-slate-700 hover:bg-slate-800 hover:border-slate-600 transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/60;
+  }
+
+  .rs-input {
+    @apply w-full px-3 py-2 rounded-xl bg-slate-950/80 border border-slate-700/80 text-xs font-medium text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/30 focus:border-cyan-500/70 transition-colors;
+  }
+}
+
+/* Legacy Glassmorphism preserved for pages not yet redesigned in Phase 1 */
+.glass-card {
+  background: rgba(255, 255, 255, 0.94);
+  color: #1e293b;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.15);
+}
+
+.glass-card-hover {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+}
+
+.orange-gradient-text {
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.orange-gradient-bg {
+  background: linear-gradient(135deg, #2563eb 0%, #0891b2 100%);
+}
+
+.soft-shadow {
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.25);
+}
+
+/* Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090d16;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
